@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; CrOS armv7l 13597.84.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.98 Safari/537.36" version="28.2.5">
+  <diagram name="Página-1" id="K__ueA05zIUYBqEAksQj">
+    <mxGraphModel dx="1096" dy="596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="rHNrWDSQD6hJSWPWJgU3-1" target="rHNrWDSQD6hJSWPWJgU3-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-1" value="&amp;nbsp; &amp;nbsp;Levar o Gato pra casa" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=4;arcSize=13;" vertex="1" parent="1">
+          <mxGeometry x="100" y="220" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="rHNrWDSQD6hJSWPWJgU3-2" target="rHNrWDSQD6hJSWPWJgU3-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-2" value="Tentar achar o dono" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=4;arcSize=13;" vertex="1" parent="1">
+          <mxGeometry x="510" y="220" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-3" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;O Gato perdido&lt;/h1&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="100" y="70" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="rHNrWDSQD6hJSWPWJgU3-6" target="rHNrWDSQD6hJSWPWJgU3-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="rHNrWDSQD6hJSWPWJgU3-6" target="rHNrWDSQD6hJSWPWJgU3-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-6" value="Você encontra um gato perdido na rua. O que você faz?" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="280" y="140" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-11" value="O gato parece com fome. O que você faz?" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;gradientColor=none;rounded=1;strokeWidth=4;arcSize=13;" vertex="1" parent="1">
+          <mxGeometry x="90" y="280" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-14" value="" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;gradientColor=none;rounded=1;strokeWidth=4;arcSize=13;" vertex="1" parent="1">
+          <mxGeometry x="520" y="315" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
