@@ -16,7 +16,7 @@
         <mxCell id="rHNrWDSQD6hJSWPWJgU3-2" value="Tentar achar o dono" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=4;arcSize=13;" parent="1" vertex="1">
           <mxGeometry x="597" y="220" width="140" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="rHNrWDSQD6hJSWPWJgU3-3" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;O Gato perdido&lt;/h1&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+        <mxCell id="rHNrWDSQD6hJSWPWJgU3-3" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;O Gato perdido&lt;/h1&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=1;fillColor=light-dark(#dfd0e6, #43303c);strokeColor=light-dark(#9a6a89, #b181a0);gradientColor=light-dark(#ad72d5, #b56185);" parent="1" vertex="1">
           <mxGeometry x="100" y="70" width="200" height="50" as="geometry" />
         </mxCell>
         <mxCell id="rHNrWDSQD6hJSWPWJgU3-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="rHNrWDSQD6hJSWPWJgU3-6" target="rHNrWDSQD6hJSWPWJgU3-1" edge="1">
